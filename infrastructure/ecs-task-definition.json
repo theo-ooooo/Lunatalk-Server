@@ -5,7 +5,7 @@
   "executionRoleArn": "arn:aws:iam::167385253527:role/ecsTaskExecutionRole",
 
   "cpu": "256",
-  "memory": "512",
+  "memory": "1024",
 
   "containerDefinitions": [
     {
@@ -41,6 +41,7 @@
         { "name": "MAIL_HOST", "value": "smtp.gmail.com" },
         { "name": "MAIL_PORT", "value": "587" },
         { "name": "TZ", "value": "Asia/Seoul" },
+        { "name": "JAVA_TOOL_OPTIONS", "value": "-Xms256m -Xmx512m -XX:MaxMetaspaceSize=256m -XX:+ExitOnOutOfMemoryError" },
         { "name": "SPRING_PROFILES_ACTIVE", "value": "prod" },
         { "name": "JWT_REFRESH_TOKEN_EXPIRATION_TIME", "value": "604800" },
         { "name": "JWT_ACCESS_TOKEN_EXPIRATION_TIME", "value": "7200" },
